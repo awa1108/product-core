@@ -6,7 +6,7 @@ import sn.isi.l3gl.core.entity.Product;
 import sn.isi.l3gl.core.repository.ProductRepository;
 
 import java.util.List;
-
+//0.0.0.1snapshot
 @Service
 public class ProductService {
 
