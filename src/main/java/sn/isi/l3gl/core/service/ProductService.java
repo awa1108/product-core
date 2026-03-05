@@ -30,4 +30,11 @@ public class ProductService {
         return productRepository.save(product);
     }
 
+    public long countLowStockProducts() {
+        return productRepository.findAll()
+                .stream()
+                .filter(p -> p.getQuantity() <= 5)
+                .count();
+    }
+
 }
