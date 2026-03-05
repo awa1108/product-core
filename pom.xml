@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>sn.isi.l3gl.core</groupId>
 	<artifactId>product-core</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+    <version>0.1.0-SNAPSHOT</version>
 	<name>product-core</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
@@ -47,6 +47,16 @@
 		</dependency>
 	</dependencies>
 
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <url>http://localhost:8081/repository/maven-snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <url>http://localhost:8081/repository/maven-releases/</url>
+        </repository>
+    </distributionManagement>
 	<build>
 		<plugins>
 			<plugin>

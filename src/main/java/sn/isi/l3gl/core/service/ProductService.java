@@ -7,6 +7,7 @@ import sn.isi.l3gl.core.repository.ProductRepository;
 
 import java.util.List;
 //0.0.0.1snapshot
+
 @Service
 public class ProductService {
 
@@ -16,6 +17,11 @@ public class ProductService {
     // Ajouter un produit
     public Product createProduct(Product product) {
         return productRepository.save(product);
+    }
+
+    // Ajouter cette méthode
+    public List<Product> listProducts() {
+        return productRepository.findAll();
     }
 
 }
